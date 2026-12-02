@@ -1,0 +1,131 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4fb;
+    color: #26364a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(40, 65, 100, 0.10);
+}
+
+h1 {
+    text-align: center;
+    color: #285b91;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #7b8999;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+h2 {
+    font-size: 19px;
+    margin-bottom: 18px;
+    color: #34495e;
+}
+
+h3 {
+    font-size: 16px;
+    margin: 22px 0 12px;
+    color: #34495e;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input[type="text"],
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid #d5dfeb;
+    border-radius: 8px;
+    font-size: 14px;
+    background: #fbfdff;
+}
+
+input:focus {
+    outline: none;
+    border-color: #4c83bd;
+}
+
+button {
+    width: 100%;
+    padding: 13px;
+    background: #3978b9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #285b91;
+}
+
+.profile-picture {
+    display: block;
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 15px auto 25px;
+    border: 4px solid #e1edf8;
+}
+
+.message {
+    background: #eaf4ff;
+    color: #285b91;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.logout {
+    display: block;
+    text-align: center;
+    margin-top: 22px;
+    color: #3978b9;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.logout:hover {
+    text-decoration: underline;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #e8edf3;
+    margin: 22px 0;
+}

@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>My Profile</h1>
+        <p class="subtitle">Manage your personal information</p>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+                {% for message in messages %}
+                    <p class="message">{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+        {% endwith %}
+
+        <h2>Welcome, {{ user.display_name }}!</h2>
+
+        <h3>Profile Picture</h3>
+
+        {% if user.profile_picture != "default.png" %}
+            <img
+                src="{{ url_for('static', filename='uploads/' + user.profile_picture) }}"
+                alt="Profile Picture"
+                class="profile-picture"
+            >
+        {% else %}
+            <p class="subtitle">No profile picture uploaded yet.</p>
+        {% endif %}
+
+        <hr class="divider">
+
+        <h3>Update Your Profile</h3>
+
+        <form method="POST" enctype="multipart/form-data">
+
+            <label>Display Name:</label>
+            <input
+                type="text"
+                name="display_name"
+                value="{{ user.display_name }}"
+                required
+            >
+
+            <label>Upload Profile Picture:</label>
+            <input
+                type="file"
+                name="profile_picture"
+                accept=".jpg,.jpeg,.png"
+            >
+
+            <button type="submit">Save Changes</button>
+
+        </form>
+
+        <a href="{{ url_for('logout') }}" class="logout">Logout</a>
+
+    </div>
+
+</body>
+</html>
